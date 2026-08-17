@@ -1,0 +1,6 @@
+@"
+.idea/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+"@ | Out-File -Encoding utf8 .gitignore
